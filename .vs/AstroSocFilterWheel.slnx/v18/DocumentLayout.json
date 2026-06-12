@@ -1,7 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\hgtho\\source\\repos\\AstroSocFilterWheel\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C708E487-E3A9-4073-A545-294B88674225}|AstroSocFilterWheel.csproj|c:\\users\\hgtho\\source\\repos\\astrosocfilterwheel\\readme.htm||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C708E487-E3A9-4073-A545-294B88674225}|AstroSocFilterWheel.csproj|solutionrelative:readme.htm||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +14,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReadMe.htm",
+              "DocumentMoniker": "C:\\Users\\hgtho\\source\\repos\\AstroSocFilterWheel\\ReadMe.htm",
+              "RelativeDocumentMoniker": "ReadMe.htm",
+              "ToolTip": "C:\\Users\\hgtho\\source\\repos\\AstroSocFilterWheel\\ReadMe.htm",
+              "RelativeToolTip": "ReadMe.htm",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-06-11T15:19:00.299Z",
+              "EditorCaption": ""
             }
           ]
         }
